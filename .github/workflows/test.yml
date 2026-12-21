@@ -16,4 +16,5 @@ jobs:
       oscript_version: ${{ matrix.oscript_version }}
       locale: "en_US"
       test_engine: oneunit
+      oneunit_version: 0.5.1
       test_recursive: true
